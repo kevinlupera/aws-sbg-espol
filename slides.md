@@ -14,6 +14,14 @@ htmlAttrs:
   lang: es
 transition: fade
 routerMode: hash
+favicon: favicon.svg
+seoMeta:
+  ogTitle: Respuesta Automática a Incidentes con AWS Nativo
+  ogDescription: Nadie apretó un botón — GuardDuty, Security Hub, EventBridge, Lambda y SNS. Charla de Kevin Lupera.
+  ogImage: https://kevinlupera.github.io/aws-sbg-espol/og.png
+  ogUrl: https://kevinlupera.github.io/aws-sbg-espol/
+  twitterCard: summary_large_image
+  twitterImage: https://kevinlupera.github.io/aws-sbg-espol/og.png
 layout: cover
 tags:
   - GuardDuty · Security Hub · EventBridge

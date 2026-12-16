@@ -6,7 +6,8 @@
     "dev": "slidev --open",
     "build": "slidev build",
     "export": "slidev export --wait 3000",
-    "icons": "node scripts/render-icons.mjs"
+    "icons": "node scripts/render-icons.mjs",
+    "brand": "node scripts/render-brand.mjs"
   },
   "dependencies": {
     "@slidev/cli": "latest",

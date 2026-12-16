@@ -10,6 +10,7 @@ pnpm dev      # http://localhost:3030 — presentador en /presenter
 pnpm build    # SPA estática en dist/
 pnpm export   # PDF (usa playwright-chromium; espera 3 s para que terminen las animaciones)
 pnpm icons    # regenera public/icons desde diagrams/aws-icons.json (necesita red)
+pnpm brand    # regenera og.png, apple-touch-icon.png y el retrato pixel (img/speaker-pixel.png)
 ```
 
 ## Estructura
@@ -24,6 +25,8 @@ pnpm icons    # regenera public/icons desde diagrams/aws-icons.json (necesita re
 | `public/icons/*.svg` | Íconos AWS dibujados a mano ([childishgirl/aws-architecture-icons](https://libraries.excalidraw.com/#childishgirl-aws-architecture-icons)), generados con `pnpm icons` |
 | `public/img/art/` | Ilustraciones recortadas de las infografías originales |
 | `public/img/slide-XX.png` | Infografías originales (6–19) |
+| `public/favicon.svg` · `apple-touch-icon.png` · `og.png` | Favicon, ícono y tarjeta OpenGraph (1200×630) con el retrato pixel; generados con `pnpm brand` |
+| `index.html` | Tags extra del `<head>` (apple-touch-icon, theme-color) |
 | `styles/index.css` | Tokens de color y tipografía (IBM Plex Mono + Inter) |
 
 El canvas es de 960×540 px, igual que la diapositiva original en puntos, así que las posiciones del pptx se copian tal cual.
