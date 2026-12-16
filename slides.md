@@ -42,7 +42,7 @@ Bienvenida. Presentar el tema: respuesta automática a incidentes usando solo se
 
 ---
 layout: speaker
-image: /img/speaker.jpg
+image: img/speaker.jpg
 tags:
   - AWS Certified Solutions Architect - Professional
   - Developer Leader · Alegra
