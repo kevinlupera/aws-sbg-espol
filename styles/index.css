@@ -1,0 +1,64 @@
+/* Preset: Custom — derived from the reference post style
+   (black canvas, thin frame lines, mono headings, green tags, colored icon tiles).
+   Token names are the shared contract; components depend on them. */
+:root {
+  --bg: #000000;
+  --panel: #111111;
+  --line: #464646;      /* frame lines */
+  --fg: #ffffff;
+  --muted: #d4d4d4;
+  --accent: #6de051;    /* kicker + tags green */
+  --accent-dim: rgba(109, 224, 81, 0.12);
+  --ok: #6de051;
+  --danger: #ff6a15;
+  --on-accent: #000000;
+  --tile-purple: #b15cff;
+  --tile-green: #6de051;
+  --tile-orange: #ff6a15;
+  --tile-blue: #1571ff;
+  --font-display: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --font-body: "Inter", "Amazon Ember", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+
+.slidev-layout {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  padding: 0;
+}
+.slidev-layout h1,
+.slidev-layout h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--fg);
+  letter-spacing: 0;
+  line-height: 1.15;
+  margin: 0;
+}
+.slidev-layout p,
+.slidev-layout li { color: var(--fg); }
+/* Default theme dims the paragraph after a heading; this style does not. */
+.slidev-layout p,
+.slidev-layout h1 + p { opacity: 1; }
+.slidev-layout strong { color: var(--fg); }
+.slidev-layout a { color: var(--accent); text-decoration: underline; border: 0; }
+
+/* Content area sits inside the frame drawn by global-top.vue (x >= 60, 40 <= y <= 500). */
+.slidev-layout .kicker {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--accent);
+  margin: 0 0 14px;
+}
+.slidev-layout .tag {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 7px 12px;
+  margin: 0 10px 10px 0;
+}
