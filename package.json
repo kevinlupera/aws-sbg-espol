@@ -1,0 +1,20 @@
+{
+  "name": "aws-sbg-espol",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export --wait 3000",
+    "icons": "node scripts/render-icons.mjs"
+  },
+  "dependencies": {
+    "@slidev/cli": "latest",
+    "@slidev/theme-default": "latest",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.66.0"
+  },
+  "packageManager": "pnpm@12.21.0"
+}
