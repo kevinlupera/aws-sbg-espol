@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 2x2 brand tiles (blue dot, purple star, orange pills, green dots) on black -->
+  <rect width="64" height="64" rx="10" fill="#000"/>
+  <rect x="6" y="6" width="25" height="25" fill="#1571ff"/>
+  <circle cx="18.5" cy="18.5" r="6.5" fill="#000"/>
+  <rect x="33" y="6" width="25" height="25" fill="#b15cff"/>
+  <path d="M45.5 9.5L47.5 16.5L54.5 18.5L47.5 20.5L45.5 27.5L43.5 20.5L36.5 18.5L43.5 16.5Z" fill="#000"/>
+  <rect x="6" y="33" width="25" height="25" fill="#ff6a15"/>
+  <rect x="10" y="38.5" width="17" height="5.5" rx="2.75" fill="#000"/>
+  <rect x="10" y="47" width="17" height="5.5" rx="2.75" fill="#000"/>
+  <rect x="33" y="33" width="25" height="25" fill="#6de051"/>
+  <circle cx="40.5" cy="40.5" r="3" fill="#000"/><circle cx="50.5" cy="40.5" r="3" fill="#000"/>
+  <circle cx="40.5" cy="50.5" r="3" fill="#000"/><circle cx="50.5" cy="50.5" r="3" fill="#000"/>
+</svg>
