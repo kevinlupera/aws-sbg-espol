@@ -53,15 +53,15 @@ const days = [
 .day { display: block; height: 40px; font-family: var(--font-display); font-size: 26px; line-height: 40px; color: var(--c); }
 .card { position: absolute; left: 0; top: 76px; width: 196px; padding: 12px 14px; background: #0d0d0d; border: 1px solid #2a2a2a; border-top: 3px solid var(--c); }
 .card b { display: block; font-size: 14px; line-height: 1.25; color: var(--fg); margin-bottom: 5px; }
-.card span { display: block; font-size: 11px; line-height: 1.35; color: var(--muted); }
+.card span { display: block; font-size: 14px; line-height: 1.35; color: var(--muted); }
 
 .fine { position: absolute; left: 652px; top: 0; width: 202px; height: 226px; padding: 14px 14px; background: linear-gradient(160deg, rgba(255, 106, 21, 0.2), #0d0d0d 65%); border: 1px solid var(--tile-orange); animation: rise 0.5s 0.9s both ease-out; }
 .fine::before { content: ''; position: absolute; left: -1px; top: -1px; width: 46px; height: 4px; background: var(--tile-orange); }
-.fine img { width: 52px; height: 52px; animation: ring 2.4s 1.6s infinite; transform-origin: 50% 20%; }
-.label { margin: 8px 0 14px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.fine img { width: 40px; height: 40px; animation: ring 2.4s 1.6s infinite; transform-origin: 50% 20%; }
+.label { margin: 8px 0 10px; font-size: 14px; line-height: 1.3; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
 .fine b { display: block; font-size: 14px; color: var(--muted); }
 .big { display: block; margin: 2px 0 4px; font-family: var(--font-display); font-size: 30px; font-weight: 700; line-height: 1; color: var(--tile-orange); text-shadow: 0 0 22px rgba(255, 106, 21, 0.45); }
-.sm { font-size: 12px; color: var(--muted); }
+.sm { font-size: 14px; color: var(--muted); }
 
 .auto { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; display: flex; align-items: center; gap: 12px; padding: 0 20px; background: rgba(109, 224, 81, 0.1); border: 1px solid var(--tile-green); animation: rise 0.5s 1.3s both ease-out; }
 .auto img { width: 50px; height: 50px; }

@@ -43,16 +43,16 @@ const steps = [
 .editor { position: absolute; left: 0; top: 0; width: 560px; height: 296px; background: #060606; border: 1px solid #2a2a2a; overflow: hidden; animation: rise 0.5s both ease-out; }
 .bar { display: flex; align-items: center; gap: 5px; padding: 9px 12px; border-bottom: 1px solid #1c1c1c; background: #0d0d0d; }
 .bar i { width: 8px; height: 8px; border-radius: 50%; background: #333; }
-.bar span { margin-left: 10px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
-.bar em { margin-left: auto; font-style: normal; font-size: 10px; color: var(--tile-green); }
-.code { margin: 0; padding: 14px 0; font-size: 12.5px; line-height: 26px; color: var(--muted); background: transparent; white-space: pre; }
-.ln { display: inline-block; width: 38px; padding-right: 14px; text-align: right; color: #4a4a4a; user-select: none; }
+.bar span { margin-left: 10px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.bar em { margin-left: auto; font-style: normal; font-size: 14px; color: var(--tile-green); }
+.code { margin: 0; padding: 14px 0; font-size: 14px; line-height: 26px; color: var(--muted); background: transparent; white-space: pre; }
+.ln { display: inline-block; width: 38px; padding-right: 14px; text-align: right; color: #8a8a8a; user-select: none; }
 .ln.hot.c-blue { color: var(--tile-blue); } .ln.hot.c-purple { color: var(--tile-purple); } .ln.hot.c-green { color: var(--tile-green); }
 .row { display: inline-block; padding: 0 12px 0 0; margin-right: -9999px; width: 520px; animation: glow 0.6s both; }
 .row.blue { border-left: 3px solid var(--tile-blue); background: rgba(21, 113, 255, 0.14); animation-delay: 0.5s; margin-left: -3px; }
 .row.purple { border-left: 3px solid var(--tile-purple); background: rgba(177, 92, 255, 0.14); animation-delay: 0.85s; margin-left: -3px; }
 .row.green { border-left: 3px solid var(--tile-green); background: rgba(109, 224, 81, 0.12); animation-delay: 1.2s; margin-left: -3px; }
-.kw { color: #ff7ab2; } .fn { color: #7cc4ff; } .st { color: var(--tile-green); } .nm { color: var(--tile-orange); } .cm { color: #6b6b6b; }
+.kw { color: #ff7ab2; } .fn { color: #7cc4ff; } .st { color: var(--tile-green); } .nm { color: var(--tile-orange); } .cm { color: #8a8a8a; }
 .scan { position: absolute; left: 0; right: 0; top: 40px; height: 36px; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.05), transparent); animation: scan 4s ease-in-out infinite; }
 @keyframes scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(240px); } }
 

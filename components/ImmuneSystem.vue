@@ -55,7 +55,7 @@ const path = (o: (typeof organs)[number]) => {
 
 .hub { position: absolute; left: 372px; top: 70px; width: 110px; height: 110px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #000; border: 2px solid var(--fg); animation: pop 0.5s both cubic-bezier(0.2, 0.9, 0.3, 1.4); }
 .hub b { font-family: var(--font-display); font-size: 30px; line-height: 1; }
-.hub i { margin-top: 5px; font-style: normal; font-size: 10px; text-transform: uppercase; color: #8a8a8a; }
+.hub i { margin-top: 5px; font-style: normal; font-size: 14px; text-transform: uppercase; color: #8a8a8a; }
 .ring { position: absolute; inset: -2px; border: 1px solid var(--fg); animation: pulse 2.4s 0.8s infinite ease-out; pointer-events: none; }
 .ring.r2 { animation-delay: 2s; }
 @keyframes pulse { from { transform: scale(1); opacity: 0.6; } to { transform: scale(1.7); opacity: 0; } }
@@ -66,9 +66,9 @@ const path = (o: (typeof organs)[number]) => {
 .art { width: 70px; height: 70px; flex: none; object-fit: contain; animation: bob 3.6s infinite ease-in-out; }
 .organ:nth-of-type(even) .art { animation-delay: -1.8s; }
 .txt { min-width: 0; }
-.n { display: block; font-size: 10px; font-weight: 700; color: var(--c); }
+.n { display: block; font-size: 14px; font-weight: 700; color: var(--c); }
 .txt b { display: block; margin: 2px 0 6px; font-size: 14px; line-height: 1.2; color: var(--fg); }
-.svc { display: flex; align-items: center; gap: 6px; font-family: var(--font-body); font-size: 12px; color: var(--muted); }
+.svc { display: flex; align-items: center; gap: 6px; font-family: var(--font-body); font-size: 14px; color: var(--muted); }
 .svc img { width: 36px; height: 36px; }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
 @keyframes bob { 50% { transform: translateY(-4px); } }

@@ -40,7 +40,7 @@ const links = [
 }
 .row img { width: 30px; height: 30px; }
 .row.link { grid-template-columns: 134px 1fr; border-left-color: var(--tile-green); }
-.label { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.label { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
 .row b { font-size: 17px; }
 .row.link b { color: var(--tile-green); }
 
@@ -48,7 +48,7 @@ const links = [
 .qr { width: 236px; height: 236px; padding: 10px; background: #fff; box-shadow: 0 0 0 6px rgba(109, 224, 81, 0.15), 14px 14px 0 var(--tile-green); }
 .qr img { width: 100%; height: 100%; }
 .meta { display: flex; flex-direction: column; gap: 8px; }
-.tag { align-self: flex-start; background: var(--tile-green); color: #000; font-weight: 700; font-size: 12px; padding: 4px 8px; }
-.meta a { font-size: 11px; line-height: 1.4; color: var(--muted); text-decoration: none; border: 0; }
+.tag { align-self: flex-start; background: var(--tile-green); color: #000; font-weight: 700; font-size: 14px; padding: 4px 8px; }
+.meta a { font-size: 14px; line-height: 1.4; color: var(--muted); text-decoration: none; border: 0; }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
 </style>

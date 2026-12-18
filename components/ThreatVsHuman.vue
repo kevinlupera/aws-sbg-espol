@@ -51,17 +51,17 @@ const human = ['Leer', 'Investigar', 'Aprobar', 'Mitigar']
 .atk { border-color: #5a2a0c; background: linear-gradient(135deg, rgba(255, 106, 21, 0.1), #0a0a0a 60%); }
 .hum::before { background: #6b6b6b; }
 .hum { animation-delay: 150ms; }
-.label { margin: 0 0 8px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.label { margin: 0 0 8px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
 .hero-row { display: flex; align-items: center; gap: 14px; margin-top: 6px; }
 .art { width: 112px; height: 112px; object-fit: contain; flex: none; }
 .hero { display: block; font-family: var(--font-display); font-size: 44px; line-height: 1; font-weight: 700; white-space: nowrap; }
 .atk .hero { color: var(--tile-orange); text-shadow: 0 0 24px rgba(255, 106, 21, 0.45); animation: pop 0.5s 0.5s both cubic-bezier(0.2, 0.9, 0.3, 1.4); }
 .hum .hero { color: var(--muted); font-size: 36px; opacity: 0.85; }
-.sub { display: block; margin-top: 6px; font-size: 11px; color: #8a8a8a; }
+.sub { display: block; margin-top: 6px; font-size: 14px; color: #8a8a8a; }
 
 .steps { display: flex; gap: 6px; margin: 22px 0 0 !important; padding: 0 !important; list-style: none; }
-.steps li { margin: 0 !important; display: flex; align-items: center; gap: 6px; padding: 9px 9px; font-size: 13px; color: var(--fg); background: #000; border: 1px solid #262626; animation: rise 0.4s both ease-out; }
-.steps i { font-style: normal; font-size: 10px; font-weight: 700; color: #6b6b6b; }
+.steps li { margin: 0 !important; display: flex; align-items: center; gap: 6px; padding: 9px 9px; font-size: 14px; color: var(--fg); background: #000; border: 1px solid #262626; animation: rise 0.4s both ease-out; }
+.steps i { font-style: normal; font-size: 14px; font-weight: 700; color: #8a8a8a; }
 .atk .steps li { border-color: #5a2a0c; }
 .atk .steps i { color: var(--tile-orange); }
 
@@ -70,11 +70,11 @@ const human = ['Leer', 'Investigar', 'Aprobar', 'Mitigar']
 .atk .fill { background: var(--tile-orange); box-shadow: 0 0 14px var(--tile-orange); animation: snap 0.25s 0.9s both ease-out; }
 .hum .fill { width: 100%; background: #8a8a8a; animation: crawl 2.4s 0.4s both linear; }
 .hum .fill::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent 0 10px, rgba(0, 0, 0, 0.45) 10px 12px); }
-.end { margin: 8px 0 0; font-size: 12px; font-weight: 700; }
+.end { margin: 8px 0 0; font-size: 14px; font-weight: 700; }
 .atk .end { color: var(--tile-orange); animation: rise 0.3s 1.15s both; }
 .hum .end { color: #8a8a8a; animation: blink 1.4s 2.2s infinite both; }
 
-.vs { position: absolute; left: 50%; top: 22px; transform: translate(-50%, 0); z-index: 2; width: 34px; height: 34px; display: grid; place-items: center; font-size: 11px; font-weight: 700; color: #000; background: var(--fg); animation: pop 0.4s 0.3s both; }
+.vs { position: absolute; left: 50%; top: 22px; transform: translate(-50%, 0); z-index: 2; width: 34px; height: 34px; display: grid; place-items: center; font-size: 14px; font-weight: 700; color: #000; background: var(--fg); animation: pop 0.4s 0.3s both; }
 
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
 @keyframes pop { from { opacity: 0; scale: 0.8; } }

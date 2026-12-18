@@ -46,8 +46,8 @@ const line = 'M0 20 C 40 22, 60 60, 95 70 S 150 100, 190 112 S 250 130, 290 138 
 .s2 { animation-delay: 0.6s; } .s2::before { background: var(--tile-blue); }
 header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
 header img { width: 40px; height: 40px; }
-header span { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
-.live { margin-left: auto; font-style: normal; font-size: 10px; color: var(--tile-green); animation: blink 1.6s ease-in-out infinite; }
+header span { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.live { margin-left: auto; font-style: normal; font-size: 14px; color: var(--tile-green); animation: blink 1.6s ease-in-out infinite; }
 .plot { position: relative; flex: 1; min-height: 0; margin: 6px 6px 8px 0; }
 .chart { width: 100%; height: 100%; display: block; }
 .gridlines path { stroke: #1f1f1f; stroke-width: 1; fill: none; vector-effect: non-scaling-stroke; }
@@ -63,7 +63,7 @@ code { font-size: 14px; color: #7cc4ff; background: transparent; padding: 0; }
 .gauge-track { stroke: #1f1f1f; }
 .gauge-fill { stroke: var(--tile-purple); stroke-dasharray: 158; animation: draw 1.4s 0.6s both ease-out; }
 .tags { display: flex; flex-direction: column; gap: 8px; }
-.tags b { font-size: 11px; padding: 2px 8px; color: #000; background: var(--tile-purple); }
+.tags b { font-size: 14px; padding: 2px 8px; color: #000; background: var(--tile-purple); }
 
 .bars { flex: 1; display: flex; align-items: flex-end; gap: 8px; min-height: 0; border-bottom: 1px solid #2a2a2a; }
 .bars i { flex: 1; background: var(--tile-blue); transform-origin: bottom; animation: grow 0.6s both ease-out; }

@@ -39,11 +39,11 @@ const steps = [
 .step { position: absolute; top: 40px; width: 154px; height: 212px; padding: 12px; display: flex; flex-direction: column; align-items: center; text-align: center; background: #0a0a0a; border: 1px solid #2a2a2a; animation: rise 0.5s both ease-out; }
 .step::before { content: ''; position: absolute; left: -1px; top: -1px; width: 46px; height: 4px; background: var(--c); }
 .step::after { content: ''; position: absolute; left: 50%; top: -22px; width: 10px; height: 10px; margin-left: -5px; background: #000; border: 2px solid var(--c); }
-.art { width: 104px; height: 104px; object-fit: contain; }
+.art { width: 86px; height: 86px; object-fit: contain; }
 .name { margin: 10px 0 8px; font-size: 14px; font-weight: 700; color: var(--fg); }
 .name i { font-style: normal; color: var(--c); }
-.svc { display: flex; align-items: center; gap: 6px; margin: 0; font-family: var(--font-body); font-size: 12px; color: var(--muted); }
-.organ { margin: 0 0 6px; font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c); }
+.svc { display: flex; align-items: center; gap: 6px; margin: auto 0 0; white-space: nowrap; font-family: var(--font-body); font-size: 14px; color: var(--muted); }
+.organ { display: flex; align-items: center; justify-content: center; min-height: 2.4em; margin: 0 0 6px; font-family: var(--font-mono); font-size: 14px; line-height: 1.2; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: var(--c); }
 .svc img { width: 40px; height: 40px; }
 
 .badge { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 12px 26px; background: rgba(109, 224, 81, 0.1); border: 1px solid var(--tile-green); animation: rise 0.5s 1.4s both ease-out; }

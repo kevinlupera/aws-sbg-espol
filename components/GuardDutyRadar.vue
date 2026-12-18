@@ -18,7 +18,7 @@ const WAVE_TAIL = 'M120 30 L 128 4 L 136 36 L 144 30 S 160 24, 170 30 S 184 34, 
       <path
         v-for="(s, i) in sources"
         :key="i"
-        :d="`M158 ${srcY(i)} C 190 ${srcY(i)}, 190 170, 224 170`"
+        :d="`M196 ${srcY(i)} C 212 ${srcY(i)}, 208 170, 224 170`"
         class="wire"
       />
       <path d="M488 150 L 530 150" class="wire hot" />
@@ -81,18 +81,18 @@ const WAVE_TAIL = 'M120 30 L 128 4 L 136 36 L 144 30 S 160 24, 170 30 S 184 34, 
 .packet.hot { fill: var(--tile-orange); filter: drop-shadow(0 0 6px var(--tile-orange)); }
 @keyframes flow { to { stroke-dashoffset: -18; } }
 @keyframes show { to { opacity: 1; } }
-.label { margin: 0; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.label { margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
 
-.sources { position: absolute; left: 0; top: 0; width: 158px; }
-.sources .label { height: 34px; line-height: 34px; padding-top: 10px; }
+.sources { position: absolute; left: 0; top: 0; width: 196px; }
+.sources .label { height: 34px; line-height: 34px; padding-top: 10px; letter-spacing: 0.04em; white-space: nowrap; }
 .src {
   display: flex; align-items: center; gap: 8px; height: 68px; margin-bottom: 14px; padding: 0 9px;
   background: #0d0d0d; border: 1px solid #2a2a2a; border-left: 3px solid var(--tile-blue); animation: rise 0.5s both ease-out;
 }
 .src img { width: 40px; height: 40px; flex: none; }
-.src .dns { flex: none; display: grid; place-items: center; width: 30px; height: 30px; font-size: 10px; font-weight: 700; color: #000; background: var(--tile-blue); }
-.src b { display: block; font-size: 11px; color: var(--fg); }
-.src div span { display: block; margin-top: 2px; font-size: 10px; line-height: 1.25; color: #8a8a8a; }
+.src .dns { flex: none; display: grid; place-items: center; width: 30px; height: 30px; font-size: 14px; font-weight: 700; color: #000; background: var(--tile-blue); }
+.src b { display: block; font-size: 14px; color: var(--fg); }
+.src div span { display: block; margin-top: 2px; font-size: 14px; line-height: 1.25; color: #8a8a8a; }
 @keyframes rise { from { opacity: 0; transform: translateX(-14px); } }
 
 .gd {
@@ -125,15 +125,15 @@ const WAVE_TAIL = 'M120 30 L 128 4 L 136 36 L 144 30 S 160 24, 170 30 S 184 34, 
   box-shadow: 0 0 40px rgba(255, 106, 21, 0.18); animation: pop 0.5s 1.9s both cubic-bezier(0.2, 0.9, 0.3, 1.3);
 }
 .finding header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
-.sev { font-size: 10px; font-weight: 700; padding: 2px 7px; color: #000; background: var(--tile-orange); }
-.who { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.sev { font-size: 14px; font-weight: 700; padding: 2px 7px; color: #000; background: var(--tile-orange); }
+.who { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
 .type { display: block; font-size: 15px; line-height: 1.25; color: var(--fg); margin-bottom: 12px; }
-.line1 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 12px; color: var(--muted); }
+.line1 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 14px; color: var(--muted); }
 .line1 .ec2 { display: grid; place-items: center; width: 26px; height: 26px; background: var(--tile-orange); }
 .line1 .ec2 img { width: 28px; height: 28px; }
 .line1 em { font-style: normal; color: var(--tile-orange); }
 .line1 u { text-decoration: none; color: var(--tile-orange); font-weight: 700; }
-.line2 { margin: 0; font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8a8a; }
+.line2 { margin: 0; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8a8a; }
 @keyframes pop { from { opacity: 0; transform: scale(0.85) translateY(10px); } }
 
 .norules {

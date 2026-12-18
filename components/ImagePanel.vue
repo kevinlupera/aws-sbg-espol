@@ -26,7 +26,7 @@ withDefaults(defineProps<{ src: string; label: string; accent?: 'purple' | 'gree
 .panel::before { content: ''; position: absolute; left: -1px; top: -1px; width: 46px; height: 4px; background: var(--a); }
 figcaption {
   display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-bottom: 1px solid #1c1c1c;
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a;
+  font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a;
 }
 figcaption i { width: 7px; height: 7px; border-radius: 50%; background: #333; }
 figcaption span { margin-left: 8px; }
