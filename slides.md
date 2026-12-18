@@ -345,9 +345,12 @@ kicker: Arquitectura
 
 # Pipeline de respuesta automática
 
-<ImagePanel :src="'img/diagram-pipeline.png'" label="arquitectura · pipeline" accent="green" />
+<AwsDiagram name="pipeline" />
 
 <!--
+Diagrama generado desde diagrams/pipeline.diagram.json y verificado contra cdk.out (pnpm check-diagrams).
+Ojo: la regla de EventBridge escucha a GuardDuty directo (source aws.guardduty, severity >= 7); Security Hub agrega los hallazgos en paralelo, no está en el camino del disparo.
+
 Texto original (pptx):
 Pipeline de respuesta automática a incidentes:
 GuardDuty (detección con ML y threat intel) → finding generado → Security Hub (agrega y prioriza hallazgos; CloudTrail: auditoría multi-región) → severity ≥ 7 → EventBridge (regla: filtra HIGH / CRITICAL) → dispara Lambda → Lambda isolate-resource (aísla EC2 o bloquea IAM user) → publica alerta → SNS (email al equipo de seguridad)
@@ -359,9 +362,11 @@ kicker: Infraestructura como código
 
 # Stacks CDK
 
-<ImagePanel :src="'img/diagram-cdk-stacks.png'" label="cdk · stacks" accent="blue" />
+<AwsDiagram name="cdk-stacks" />
 
 <!--
+Diagrama generado desde diagrams/cdk-stacks.diagram.json y verificado contra cdk.out/manifest.json: incluye EC2DemoStack (instancia víctima del demo), que el diagrama original no tenía.
+
 Texto original (pptx):
 Estructura de stacks CDK (AWS account / región): GuardDutyStack (guardduty-stack.ts), CloudTrailStack (cloudtrail-stack.ts), NotificationStack (notification-stack.ts), SecurityHubStack (securityhub-stack.ts), ResponseStack (response-stack.ts), config.ts (email, región, severidad). GuardDutyStack → depende → SecurityHubStack; orden de deploy → ResponseStack.
 -->

@@ -1,0 +1,83 @@
+{
+  "title": "GuardDuty dispara EventBridge, Lambda aísla el recurso y SNS avisa; Security Hub agrega en paralelo",
+  "group": {
+    "label": "AWS account · región",
+    "icon": "AWS-Account_32"
+  },
+  "legend": {
+    "flow": "evento",
+    "assoc": "fuente de datos"
+  },
+  "nodes": [
+    {
+      "id": "guardduty",
+      "label": "GuardDuty",
+      "sub": "detecta la amenaza",
+      "icon": "Amazon-GuardDuty",
+      "cfn": "AWS::GuardDuty::Detector"
+    },
+    {
+      "id": "eventbridge",
+      "label": "EventBridge",
+      "sub": "solo severidad ≥ 7",
+      "icon": "Amazon-EventBridge",
+      "cfn": "AWS::Events::Rule"
+    },
+    {
+      "id": "lambda",
+      "label": "Lambda",
+      "sub": "aísla EC2 o bloquea IAM",
+      "icon": "AWS-Lambda",
+      "accent": true,
+      "cfn": "AWS::Lambda::Function"
+    },
+    {
+      "id": "sns",
+      "label": "SNS",
+      "sub": "email al equipo",
+      "icon": "Amazon-Simple-Notification-Service",
+      "cfn": "AWS::SNS::Topic"
+    },
+    {
+      "id": "cloudtrail",
+      "label": "CloudTrail",
+      "sub": "auditoría multi-región",
+      "icon": "AWS-CloudTrail",
+      "cfn": "AWS::CloudTrail::Trail"
+    },
+    {
+      "id": "securityhub",
+      "label": "Security Hub",
+      "sub": "agrega y prioriza",
+      "icon": "AWS-Security-Hub",
+      "cfn": "AWS::SecurityHub::Hub"
+    }
+  ],
+  "edges": [
+    {
+      "from": "guardduty",
+      "to": "eventbridge",
+      "label": "finding"
+    },
+    {
+      "from": "eventbridge",
+      "to": "lambda",
+      "label": "dispara"
+    },
+    {
+      "from": "lambda",
+      "to": "sns",
+      "label": "publica"
+    },
+    {
+      "from": "guardduty",
+      "to": "securityhub",
+      "label": "finding"
+    },
+    {
+      "from": "guardduty",
+      "to": "cloudtrail",
+      "kind": "assoc"
+    }
+  ]
+}
