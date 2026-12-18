@@ -13,7 +13,8 @@ pnpm icons    # regenera public/icons desde diagrams/aws-icons.json (necesita re
 pnpm brand    # regenera og.png, apple-touch-icon.png y el retrato pixel (img/speaker-pixel.png)
 pnpm aws-icons <carpeta>          # copia los íconos oficiales de AWS (paquete descomprimido) a public/icons/aws
 pnpm check-diagrams <ruta/cdk.out> # verifica diagrams/*.diagram.json contra el cdk synth real
-pnpm shoot [slides]               # tras pnpm build: capturas en shots/ (+ daltonismo) y auditoría de tamaño y contraste
+pnpm shoot [slides]               # tras pnpm build: capturas en shots/ (+ daltonismo, hoja de contactos) y auditoría de tamaño, contraste y desbordes
+pnpm test                         # tests del layout de AwsDiagram
 ```
 
 ## Estructura
@@ -25,7 +26,7 @@ pnpm shoot [slides]               # tras pnpm build: capturas en shots/ (+ dalto
 | `layouts/cover.vue` · `speaker.vue` · `agenda.vue` · `default.vue` | Layouts base |
 | `layouts/full-image.vue` | Infografía original a pantalla completa (`image: /img/slide-XX.png`) por si querés volver |
 | `components/*.vue` | Una UI animada por slide: ServiceGrid (4–5), ThreatVsHuman (6), LopdpTimeline (7), ImmuneSystem (8), AlertJourney (9), GuardDutyRadar (10), SecurityHubFunnel (11), EventRouter (12), LambdaActions (13), SlackNotify (14), CodeAnatomy (15), ParadigmTable (16), SafeToFail (17), VitalsDashboard (18), ClosingSteps (19), AwsDiagram (20–21), ImagePanel (22, 24), ContactCard (26), Tiles (portada) |
-| `diagrams/*.diagram.json` · `components/AwsDiagram.vue` | Diagramas como código de las slides 20–21, verificados contra `cdk.out` de aws-incident-response |
+| `diagrams/*.diagram.json` · `components/AwsDiagram.vue` · `components/aws-diagram-layout.mjs` | Diagramas como código de las slides 20–21, verificados contra `cdk.out` de aws-incident-response |
 | `public/icons/aws/*.svg` | Íconos oficiales de AWS Architecture Icons (paquete 07/2026), sin modificar |
 | `public/icons/*.svg` | Íconos AWS dibujados a mano ([childishgirl/aws-architecture-icons](https://libraries.excalidraw.com/#childishgirl-aws-architecture-icons)), generados con `pnpm icons` |
 | `public/img/art/` | Ilustraciones recortadas de las infografías originales |

@@ -10,7 +10,8 @@
     "brand": "node scripts/render-brand.mjs",
     "aws-icons": "node scripts/aws-icons.mjs",
     "check-diagrams": "node scripts/check-diagrams.mjs",
-    "shoot": "node scripts/shoot.mjs"
+    "shoot": "node scripts/shoot.mjs",
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "@slidev/cli": "latest",
