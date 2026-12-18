@@ -96,6 +96,11 @@ kicker: Servicios AWS · 1/2
 <!--
 Texto original (pptx):
 AWS Security Hub · AWS Guard Duty · AWS CloudTrail
+
+Qué hace cada uno:
+- **Security Hub (el Cerebro):** junta los hallazgos de GuardDuty y otras herramientas en un solo formato (ASFF), los prioriza por severidad y evalúa la cuenta contra estándares (CIS, AWS Foundational). Sirve para ver toda la postura de seguridad en un solo panel.
+- **GuardDuty (los Sentidos):** detección de amenazas administrada. Analiza CloudTrail, VPC Flow Logs y DNS con ML y threat intel, sin agentes ni reglas que escribir. Sirve para detectar cripto-minería, credenciales robadas, comunicación con botnets.
+- **CloudTrail (la Memoria):** registra cada llamada a la API de AWS (quién, qué, cuándo, desde dónde). Sirve para auditoría, forense y como evidencia de cumplimiento (LOPDP).
 -->
 
 ---
@@ -113,6 +118,11 @@ kicker: Servicios AWS · 2/2
 <!--
 Texto original (pptx):
 AWS SNS · AWS Lambda · AWS Event Bridge
+
+Qué hace cada uno:
+- **EventBridge (el Sistema Nervioso):** bus de eventos serverless. Recibe eventos (ej. hallazgos de Security Hub), los filtra con reglas JSON (severidad, tipo) y los enruta a un destino. Sirve para separar lo urgente del ruido y disparar la respuesta.
+- **Lambda (los Glóbulos Blancos):** ejecuta código sin administrar servidores; se enciende ante un evento y cobras solo por milisegundos usados. Sirve para la remediación: aislar una EC2, desactivar una access key, bloquear un bucket S3.
+- **SNS (la Conciencia):** servicio de notificaciones pub/sub. Un mensaje publicado en un tópico llega a todos los suscriptores (email, SMS, Lambda, Slack vía Chatbot). Sirve para avisar al equipo qué pasó y qué se hizo.
 -->
 
 ---
