@@ -45,7 +45,7 @@ layout: speaker
 image: img/speaker.jpg
 tags:
   - AWS Certified Solutions Architect - Professional
-  - Developer Leader · Alegra
+  - Engineering Manager · Alegra
 ---
 
 # Kevin Lupera
@@ -56,7 +56,7 @@ Guayaquil<br>Universidad de Guayaquil
 Texto original (pptx):
 Kevin Lupera
 AWS Certified Solutions Architect - Professional
-Developer Leader - Alegra
+Engineering Manager - Alegra
 Guayaquil
 Universidad de Guayaquil
 Flyer: "Nadie apretó un botón. Respuesta automática a incidentes utilizando servicios nativos de AWS — Kevin Lupera. Martes, 7 | Abril 2026, 19:00"
@@ -439,4 +439,3 @@ Contacto
 https://linktr.ee/kevinlupera
 Repo Demo: https://github.com/kevinlupera/aws-incident-response-security-ecuador-demo.git
 -->
-
