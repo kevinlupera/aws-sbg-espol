@@ -1,0 +1,78 @@
+{
+  "title": "Stacks CDK y su orden de despliegue",
+  "card": "wide",
+  "group": {
+    "label": "AWS account · región",
+    "icon": "AWS-Account_32"
+  },
+  "legend": {
+    "dep": "se despliega antes",
+    "assoc": "configura"
+  },
+  "nodes": [
+    {
+      "id": "GuardDutyStack",
+      "label": "GuardDutyStack",
+      "icon": "Amazon-GuardDuty",
+      "cfn": "AWS::CloudFormation::Stack"
+    },
+    {
+      "id": "NotificationStack",
+      "label": "NotificationStack",
+      "icon": "Amazon-Simple-Notification-Service",
+      "cfn": "AWS::CloudFormation::Stack"
+    },
+    {
+      "id": "SecurityHubStack",
+      "label": "SecurityHubStack",
+      "icon": "AWS-Security-Hub",
+      "cfn": "AWS::CloudFormation::Stack"
+    },
+    {
+      "id": "ResponseStack",
+      "label": "ResponseStack",
+      "icon": "AWS-Lambda",
+      "accent": true,
+      "cfn": "AWS::CloudFormation::Stack"
+    },
+    {
+      "id": "config",
+      "label": "config.ts",
+      "sub": "email, región, umbral"
+    },
+    {
+      "id": "CloudTrailStack",
+      "label": "CloudTrailStack",
+      "icon": "AWS-CloudTrail",
+      "cfn": "AWS::CloudFormation::Stack"
+    },
+    {
+      "id": "EC2DemoStack",
+      "label": "EC2DemoStack",
+      "icon": "Amazon-EC2",
+      "cfn": "AWS::CloudFormation::Stack"
+    }
+  ],
+  "edges": [
+    {
+      "from": "GuardDutyStack",
+      "to": "SecurityHubStack",
+      "kind": "dep"
+    },
+    {
+      "from": "SecurityHubStack",
+      "to": "ResponseStack",
+      "kind": "dep"
+    },
+    {
+      "from": "NotificationStack",
+      "to": "ResponseStack",
+      "kind": "dep"
+    },
+    {
+      "from": "ResponseStack",
+      "to": "config",
+      "kind": "assoc"
+    }
+  ]
+}

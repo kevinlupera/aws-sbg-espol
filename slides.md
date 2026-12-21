@@ -45,7 +45,7 @@ layout: speaker
 image: img/speaker.jpg
 tags:
   - AWS Certified Solutions Architect - Professional
-  - Developer Leader · Alegra
+  - Engineering Manager · Alegra
 ---
 
 # Kevin Lupera
@@ -56,7 +56,7 @@ Guayaquil<br>Universidad de Guayaquil
 Texto original (pptx):
 Kevin Lupera
 AWS Certified Solutions Architect - Professional
-Developer Leader - Alegra
+Engineering Manager - Alegra
 Guayaquil
 Universidad de Guayaquil
 Flyer: "Nadie apretó un botón. Respuesta automática a incidentes utilizando servicios nativos de AWS — Kevin Lupera. Martes, 7 | Abril 2026, 19:00"
@@ -96,6 +96,11 @@ kicker: Servicios AWS · 1/2
 <!--
 Texto original (pptx):
 AWS Security Hub · AWS Guard Duty · AWS CloudTrail
+
+Qué hace cada uno:
+- **Security Hub (el Cerebro):** junta los hallazgos de GuardDuty y otras herramientas en un solo formato (ASFF), los prioriza por severidad y evalúa la cuenta contra estándares (CIS, AWS Foundational). Sirve para ver toda la postura de seguridad en un solo panel.
+- **GuardDuty (los Sentidos):** detección de amenazas administrada. Analiza CloudTrail, VPC Flow Logs y DNS con ML y threat intel, sin agentes ni reglas que escribir. Sirve para detectar cripto-minería, credenciales robadas, comunicación con botnets.
+- **CloudTrail (la Memoria):** registra cada llamada a la API de AWS (quién, qué, cuándo, desde dónde). Sirve para auditoría, forense y como evidencia de cumplimiento (LOPDP).
 -->
 
 ---
@@ -113,6 +118,11 @@ kicker: Servicios AWS · 2/2
 <!--
 Texto original (pptx):
 AWS SNS · AWS Lambda · AWS Event Bridge
+
+Qué hace cada uno:
+- **EventBridge (el Sistema Nervioso):** bus de eventos serverless. Recibe eventos (ej. hallazgos de Security Hub), los filtra con reglas JSON (severidad, tipo) y los enruta a un destino. Sirve para separar lo urgente del ruido y disparar la respuesta.
+- **Lambda (los Glóbulos Blancos):** ejecuta código sin administrar servidores; se enciende ante un evento y cobras solo por milisegundos usados. Sirve para la remediación: aislar una EC2, desactivar una access key, bloquear un bucket S3.
+- **SNS (la Conciencia):** servicio de notificaciones pub/sub. Un mensaje publicado en un tópico llega a todos los suscriptores (email, SMS, Lambda, Slack vía Chatbot). Sirve para avisar al equipo qué pasó y qué se hizo.
 -->
 
 ---
@@ -335,9 +345,12 @@ kicker: Arquitectura
 
 # Pipeline de respuesta automática
 
-<ImagePanel :src="'img/diagram-pipeline.png'" label="arquitectura · pipeline" accent="green" />
+<AwsDiagram name="pipeline" />
 
 <!--
+Diagrama generado desde diagrams/pipeline.diagram.json y verificado contra cdk.out (pnpm check-diagrams).
+Ojo: la regla de EventBridge escucha a GuardDuty directo (source aws.guardduty, severity >= 7); Security Hub agrega los hallazgos en paralelo, no está en el camino del disparo.
+
 Texto original (pptx):
 Pipeline de respuesta automática a incidentes:
 GuardDuty (detección con ML y threat intel) → finding generado → Security Hub (agrega y prioriza hallazgos; CloudTrail: auditoría multi-región) → severity ≥ 7 → EventBridge (regla: filtra HIGH / CRITICAL) → dispara Lambda → Lambda isolate-resource (aísla EC2 o bloquea IAM user) → publica alerta → SNS (email al equipo de seguridad)
@@ -349,9 +362,11 @@ kicker: Infraestructura como código
 
 # Stacks CDK
 
-<ImagePanel :src="'img/diagram-cdk-stacks.png'" label="cdk · stacks" accent="blue" />
+<AwsDiagram name="cdk-stacks" />
 
 <!--
+Diagrama generado desde diagrams/cdk-stacks.diagram.json y verificado contra cdk.out/manifest.json: incluye EC2DemoStack (instancia víctima del demo), que el diagrama original no tenía.
+
 Texto original (pptx):
 Estructura de stacks CDK (AWS account / región): GuardDutyStack (guardduty-stack.ts), CloudTrailStack (cloudtrail-stack.ts), NotificationStack (notification-stack.ts), SecurityHubStack (securityhub-stack.ts), ResponseStack (response-stack.ts), config.ts (email, región, severidad). GuardDutyStack → depende → SecurityHubStack; orden de deploy → ResponseStack.
 -->
@@ -424,4 +439,3 @@ Contacto
 https://linktr.ee/kevinlupera
 Repo Demo: https://github.com/kevinlupera/aws-incident-response-security-ecuador-demo.git
 -->
-

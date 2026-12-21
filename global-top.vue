@@ -28,7 +28,7 @@
   justify-content: space-between;
   font-family: var(--font-mono);
   font-weight: 700;
-  font-size: 12px;
+  font-size: 14px;
   color: var(--fg);
 }
 </style>

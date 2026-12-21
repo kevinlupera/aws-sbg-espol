@@ -37,12 +37,12 @@ defineProps<{ services: Service[] }>()
 <style scoped>
 .grid { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; width: 854px; height: 320px; margin-top: 22px; font-family: var(--font-mono); }
 .card { position: relative; display: flex; flex-direction: column; background: #0a0a0a; border: 1px solid #2a2a2a; animation: pop 0.6s both cubic-bezier(0.2, 0.9, 0.3, 1.15); }
-.tile { position: relative; flex: none; height: 224px; margin: -1px -1px 0; background: var(--c); overflow: hidden; display: grid; place-items: center; }
+.tile { position: relative; flex: none; height: 200px; margin: -1px -1px 0; background: var(--c); overflow: hidden; display: grid; place-items: center; }
 .deco { position: absolute; inset: 0; width: 100%; height: 100%; fill: rgba(0, 0, 0, 0.18); }
-.idx { position: absolute; left: 14px; top: 12px; font-size: 12px; font-weight: 700; color: #000; }
+.idx { position: absolute; left: 14px; top: 12px; font-size: 14px; font-weight: 700; color: #000; }
 .tile img { position: relative; width: 116px; height: 116px; animation: float 4s ease-in-out infinite; }
 .info { padding: 18px 18px 0; }
-.role { margin: 0 0 8px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c); font-weight: 700; }
+.role { min-height: 2.6em; margin: 0 0 8px; font-size: 14px; line-height: 1.3; letter-spacing: 0.03em; text-transform: uppercase; color: var(--c); font-weight: 700; }
 h3 { margin: 0; font-family: var(--font-display); font-size: 21px; line-height: 1.2; font-weight: 700; color: var(--fg); }
 .bar { position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: var(--c); transform-origin: left; animation: grow 0.8s 0.9s both ease-out; }
 .links { display: none; }

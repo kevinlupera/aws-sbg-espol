@@ -2,7 +2,7 @@
 // Slide 11: messy signals from many tools are normalized into one ASFF finding; compliance chips below.
 // Fixed 854x340 canvas. Field values are illustrative but use real ASFF field names.
 const signals = [
-  { name: 'GuardDuty', fmt: '{ json }', icon: 'icons/guardduty.svg', rot: -2 },
+  { name: 'GuardDuty', fmt: '{json}', icon: 'icons/guardduty.svg', rot: -2 },
   { name: 'Tercero A', fmt: 'syslog', icon: '', rot: 1.5 },
   { name: 'Tercero B', fmt: 'CEF', icon: '', rot: -1 },
   { name: 'Tercero C', fmt: 'JSON', icon: '', rot: 2 },
@@ -36,9 +36,11 @@ const sy = (i: number) => 38 + i * 62 + 25
       </header>
       <pre><span class="p">{</span>
   <span class="k">"SchemaVersion"</span>: <span class="s">"2018-10-08"</span>,
-  <span class="k">"Types"</span>: [<span class="s">"TTPs/Command and Control"</span>],
+  <span class="k">"Types"</span>: [
+    <span class="s">"TTPs/Command and Control"</span>],
   <span class="k">"Severity"</span>: { <span class="k">"Label"</span>: <span class="hl">"CRITICAL"</span> },
-  <span class="k">"Resources"</span>: [{ <span class="k">"Type"</span>: <span class="s">"AwsEc2Instance"</span> }]
+  <span class="k">"Resources"</span>: [{
+    <span class="k">"Type"</span>: <span class="s">"AwsEc2Instance"</span> }]
 <span class="p">}</span></pre>
       <div class="scan" />
     </section>
@@ -55,7 +57,7 @@ const sy = (i: number) => 38 + i * 62 + 25
 .wire.ok { stroke: var(--tile-purple); stroke-width: 2; }
 .packet { fill: var(--tile-purple); filter: drop-shadow(0 0 6px var(--tile-purple)); }
 @keyframes flow { to { stroke-dashoffset: -18; } }
-.label { margin: 0; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
+.label { margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
 
 .in { position: absolute; left: 0; top: 0; width: 200px; }
 .in .label { height: 38px; line-height: 38px; padding-top: 6px; }
@@ -65,9 +67,9 @@ const sy = (i: number) => 38 + i * 62 + 25
 }
 .sig.gd { border: 1px solid #2a2a2a; border-left: 3px solid var(--tile-blue); }
 .sig img { width: 34px; height: 34px; }
-.q { display: grid; place-items: center; width: 26px; height: 26px; font-weight: 700; color: #000; background: #6b6b6b; }
-.sig b { font-size: 11px; color: var(--fg); }
-.sig em { margin-left: auto; font-style: normal; font-size: 10px; color: #8a8a8a; }
+.q { display: grid; place-items: center; width: 26px; height: 26px; font-weight: 700; color: #000; background: #8a8a8a; }
+.sig b { font-size: 14px; color: var(--fg); }
+.sig em { margin-left: auto; white-space: nowrap; font-style: normal; font-size: 14px; color: #8a8a8a; }
 @keyframes rise { from { opacity: 0; transform: translateX(-14px) rotate(0); } }
 
 .art { position: absolute; left: 262px; top: 0; width: 200px; height: 340px; display: grid; place-items: center; background: #0f161d; border: 1px solid #2a2a2a; animation: fade 0.6s 0.4s both; }
@@ -79,12 +81,12 @@ const sy = (i: number) => 38 + i * 62 + 25
   background: #070707; border: 1px solid var(--tile-purple);
   box-shadow: 0 0 0 4px rgba(177, 92, 255, 0.08), 0 0 40px rgba(177, 92, 255, 0.12); animation: pop 0.6s 1s both cubic-bezier(0.2, 0.9, 0.3, 1.2);
 }
-.asff header { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid #2d1a44; }
-.asff header img { width: 48px; height: 48px; }
+.asff header { display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-bottom: 1px solid #2d1a44; }
+.asff header img { width: 40px; height: 40px; }
 .asff header b { display: block; font-size: 15px; color: var(--fg); }
-.asff header span { font-size: 10px; color: var(--tile-purple); }
-.asff pre { margin: 0; padding: 12px 14px; font-size: 11px; line-height: 1.75; color: var(--muted); background: transparent; }
-.k { color: #7cc4ff; } .s { color: var(--fg); } .p { color: #6b6b6b; }
+.asff header span { font-size: 14px; color: var(--tile-purple); }
+.asff pre { margin: 0; padding: 10px 14px; font-size: 14px; line-height: 1.4; color: var(--muted); background: transparent; }
+.k { color: #7cc4ff; } .s { color: var(--fg); } .p { color: #8a8a8a; }
 .hl { color: #000; background: var(--tile-orange); padding: 0 3px; font-weight: 700; }
 .scan { position: absolute; left: 0; right: 0; top: 50px; height: 36px; background: linear-gradient(180deg, transparent, rgba(177, 92, 255, 0.16), transparent); animation: scan 2.8s ease-in-out infinite; }
 @keyframes scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(130px); } }
@@ -94,7 +96,7 @@ const sy = (i: number) => 38 + i * 62 + 25
   position: absolute; top: 268px; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px;
   white-space: nowrap; font-size: 14px; font-weight: 700; color: var(--fg); background: #0d0d0d; border: 1px solid var(--tile-green); animation: rise2 0.5s both ease-out;
 }
-.chip i { font-style: normal; display: grid; place-items: center; width: 20px; height: 20px; color: #000; background: var(--tile-green); font-size: 12px; }
+.chip i { font-style: normal; display: grid; place-items: center; width: 20px; height: 20px; color: #000; background: var(--tile-green); font-size: 14px; }
 .c1 { left: 500px; animation-delay: 1.7s; }
 .c2 { left: 660px; animation-delay: 1.95s; }
 @keyframes rise2 { from { opacity: 0; transform: translateY(10px); } }

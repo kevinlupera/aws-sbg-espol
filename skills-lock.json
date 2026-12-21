@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "slidev-deck": {
+      "commit": "a063a24f2048bc9e2f4a159267e9c6b8ee80e368",
+      "computedHash": "23548d4f91c75e5d5fa5d748ef31544989a13ce72cba6a4e3e2b1ce7ec2182ec",
+      "skillPath": "skills/slidev-deck/SKILL.md",
+      "source": "kevinlupera/slidev-deck",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

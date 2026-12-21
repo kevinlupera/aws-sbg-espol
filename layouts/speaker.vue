@@ -20,7 +20,7 @@ defineProps<{ image?: string; tags?: string[] }>()
 .content :deep(h1) { font-size: 34px; line-height: 1.15; margin-bottom: 18px; }
 .content :deep(p:not(.kicker)) { font-size: 15px; line-height: 1.4; margin: 0 0 18px; }
 .tags { display: flex; flex-direction: column; align-items: flex-start; }
-.tags .tag { font-size: 12px; }
+.tags .tag { font-size: 14px; }
 /* Square photo sitting on the bottom frame line, like the tiles. */
 .photo { position: absolute; left: 520px; top: 120px; width: 380px; height: 380px; object-fit: cover; }
 </style>

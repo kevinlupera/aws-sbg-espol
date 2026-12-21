@@ -48,8 +48,8 @@ const steps = [
 .climb { position: relative; width: 854px; height: 340px; margin-top: 22px; font-family: var(--font-mono); }
 .split { position: absolute; left: 0; top: 0; animation: climb 0.6s both; }
 .split p { display: grid; grid-template-columns: 150px 30px auto; align-items: baseline; margin: 0 0 8px; font-size: 18px; }
-.split span { color: #6b6b6b; }
-.split i { font-style: normal; color: #3a3a3a; }
+.split span { color: #8a8a8a; }
+.split i { font-style: normal; color: #8a8a8a; }
 .split b { font-weight: 700; }
 .machine { color: var(--tile-orange); }
 .human { color: var(--tile-green); }
@@ -57,9 +57,9 @@ const steps = [
 .step, .goal { position: absolute; display: flex; align-items: flex-start; gap: 14px; animation: climb 0.6s both cubic-bezier(0.2, 0.9, 0.3, 1.2); }
 .tile { flex: none; width: 84px; height: 84px; fill: #000; }
 .txt { padding-top: 2px; width: 150px; }
-.n { display: block; font-size: 11px; font-weight: 700; color: #6b6b6b; }
+.n { display: block; font-size: 14px; font-weight: 700; color: #8a8a8a; }
 .txt b { display: block; font-size: 15px; line-height: 1.2; color: var(--fg); margin: 2px 0 6px; }
-.when, .goal span { display: flex; align-items: center; gap: 6px; font-family: var(--font-body); font-size: 12px; color: var(--muted); }
+.when, .goal span { display: flex; align-items: center; gap: 6px; font-family: var(--font-body); font-size: 14px; color: var(--muted); }
 .when img, .goal span img { width: 36px; height: 36px; }
 
 .goal { left: 690px; top: -6px; width: 164px; flex-direction: column; gap: 10px; }

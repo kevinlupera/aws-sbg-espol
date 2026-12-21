@@ -45,7 +45,7 @@ const o = computed(() => (props.organ ? ORGANS[props.organ] : undefined))
 
 <style scoped>
 .content { position: absolute; left: 78px; top: 56px; right: 28px; bottom: 50px; }
-.content :deep(.kicker) { font-size: 12px; margin-bottom: 6px; }
+.content :deep(.kicker) { font-size: 14px; margin-bottom: 6px; }
 .content :deep(h1) { font-size: 24px; line-height: 1.2; margin: 0; }
 .pic { position: absolute; object-fit: contain; }
 
@@ -55,7 +55,7 @@ const o = computed(() => (props.organ ? ORGANS[props.organ] : undefined))
   animation: badge 0.5s both ease-out;
 }
 .organ img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--c); }
-.organ span { display: block; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: #8a8a8a; }
+.organ span { display: block; font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #8a8a8a; }
 .organ b { display: block; font-family: var(--font-mono); font-size: 14px; color: var(--c); white-space: nowrap; }
 @keyframes badge { from { opacity: 0; transform: translateX(12px); } }
 </style>

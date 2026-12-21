@@ -29,7 +29,7 @@ const rows = [
 .para { position: relative; width: 854px; height: 330px; margin-top: 22px; font-family: var(--font-mono); }
 .head, .row { display: grid; grid-template-columns: 190px 1fr 40px 1fr; gap: 0 12px; }
 .head { height: 44px; margin-bottom: 14px; }
-.head p { margin: 0; display: flex; align-items: center; padding: 0 18px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; }
+.head p { margin: 0; display: flex; align-items: center; padding: 0 18px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; }
 .head .old { grid-column: 2; color: #8a8a8a; border-bottom: 1px solid #2a2a2a; }
 .head .now { grid-column: 4; color: var(--tile-green); border-bottom: 2px solid var(--tile-green); }
 .row { height: 78px; margin-bottom: 14px; animation: rise 0.55s both ease-out; }
@@ -37,7 +37,7 @@ const rows = [
 .k img { width: 50px; height: 50px; }
 .k b { font-size: 16px; color: var(--fg); }
 .cell { display: flex; align-items: center; padding: 0 14px; font-size: 16px; line-height: 1.2; font-weight: 700; }
-.cell.old { color: #7a7a7a; background: #080808; border: 1px dashed #333; }
+.cell.old { color: #8a8a8a; background: #080808; border: 1px dashed #333; }
 .cell.now { position: relative; color: #000; background: var(--tile-green); box-shadow: 0 0 28px rgba(109, 224, 81, 0.18); }
 .cell.now::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 40%, rgba(255, 255, 255, 0.35) 50%, transparent 60%); transform: translateX(-120%); animation: shine 4.5s 1.6s ease-in-out infinite; }
 .cell.now { overflow: hidden; }
